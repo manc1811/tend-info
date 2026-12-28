@@ -1,2 +1,124 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tend · Plan your year</title><style>
-body{margin:0 auto;padding:0 6% 40px;max-width:900px;background:#faf8ef;color:#263f35;font:17px/1.65 system-ui}header,footer{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid #d8d8ca;gap:16px}a{color:#24523f;text-underline-offset:4px}header a:first-child{display:flex;align-items:center;gap:8px;font:38px Georgia;text-decoration:none}main{padding:36px 0}h1,h2{font:normal clamp(42px,7vw,76px)/1.05 Georgia;letter-spacing:-.04em;margin:24px 0}h2{font-size:30px;margin:32px 0 0}em{color:#ae4728}p{max-width:720px}.art{display:grid;grid-template-columns:repeat(3,1fr);gap:4%;margin:44px 0 52px;padding:0 2%}.art div{padding:22% 4%;font:italic clamp(14px,3vw,26px) Georgia;background:#e2ebda;text-align:center;transform:rotate(-4deg);box-shadow:0 4px 10px #4433191a}.art div:nth-child(2){background:#f5d6c4;transform:rotate(3deg)}.art div:last-child{background:#fae6ac;transform:rotate(-2deg)}footer{border-top:1px solid #d8d8ca;border-bottom:0;font-size:14px}</style><header><a href="./"><svg width="42" height="42" viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="10" rx="5" ry="9" fill="#df7650" transform="rotate(0 20 20)"/><ellipse cx="20" cy="10" rx="5" ry="9" fill="#df7650" transform="rotate(40 20 20)"/><ellipse cx="20" cy="10" rx="5" ry="9" fill="#df7650" transform="rotate(80 20 20)"/><ellipse cx="20" cy="10" rx="5" ry="9" fill="#df7650" transform="rotate(120 20 20)"/><ellipse cx="20" cy="10" rx="5" ry="9" fill="#df7650" transform="rotate(160 20 20)"/><ellipse cx="20" cy="10" rx="5" ry="9" fill="#df7650" transform="rotate(200 20 20)"/><ellipse cx="20" cy="10" rx="5" ry="9" fill="#df7650" transform="rotate(240 20 20)"/><ellipse cx="20" cy="10" rx="5" ry="9" fill="#df7650" transform="rotate(280 20 20)"/><ellipse cx="20" cy="10" rx="5" ry="9" fill="#df7650" transform="rotate(320 20 20)"/><circle cx="20" cy="20" r="5" fill="#854024"/></svg>Tend</a><a href="privacy.html">Privacy policy</a></header><main><h1>One small step toward<br><em>the life you imagine.</em></h1><p>Tend is a personal wellness planner. Build a vision board, turn a picture into a small daily habit and make space for it on your calendar.</p><p><a href="https://tend-five-kappa.vercel.app/">Open Tend</a></p><div class="art"><div>Fresh air</div><div>Slow mornings</div><div>Make things</div></div><h2>Start with a picture</h2><p>Choose a photo or paste a Pin link. Our planned Pinterest connection will let you pick a Pin from your own boards without giving Tend permission to post or change anything on Pinterest.</p><h2>Keep it small</h2><p>Pair a habit with something you already do. After your morning tea, take a five-minute walk. On a harder day, step outside for one breath.</p><h2>Come back when you’re ready</h2><p>Check in each month, adjust your plans and write a letter to open next year. Your little plant grows when you show up and waits when you need a break.</p></main><footer>Tend · Personal wellness planner<a href="https://github.com/manc1811">Developer profile</a></footer></html>
+<!doctype html>
+<html lang="en">
+<head><base href="https://tend-five-kappa.vercel.app/"><link rel="canonical" href="https://tend-five-kappa.vercel.app/about/">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tend: a vision board you come back to</title>
+  <meta name="description" content="Tend is a calm vision board with small daily steps, a gentle calendar and letters to your future self. Start as a guest, no account needed.">
+  <meta name="theme-color" content="#faf8f1">
+  <meta property="og:title" content="Tend: a vision board you come back to">
+  <meta property="og:description" content="Gather what matters, then tend to it one small step at a time.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="/tend.png">
+  <link rel="preload" href="/about/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/about/page.css">
+</head>
+<body>
+  <a class="skip" href="https://tend-five-kappa.vercel.app/about/#main">Skip to content</a>
+  <header class="top wrap">
+    <a class="brand" href="/about/" aria-label="Tend, about page"><img src="/tend.png" alt="" width="44" height="44">Tend</a>
+    <nav aria-label="Main">
+      <a class="quiet" href="https://tend-five-kappa.vercel.app/about/#inside">What’s inside</a>
+      <a class="quiet" href="https://tend-five-kappa.vercel.app/about/#pinterest">Pinterest</a>
+      <a class="quiet" href="https://tend-five-kappa.vercel.app/about/#data">Your data</a>
+      <a class="button small" href="/">Open Tend</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap">
+      <h1>A vision board you <em>come back to.</em></h1>
+      <div class="lede">
+        <p>Gather the things you want more of. Then tend to them, one small step at a time.</p>
+        <a class="button" href="/">Start your board</a>
+        <span class="hand">no account needed</span>
+      </div>
+      <figure class="board">
+        <img src="/about/board.webp" width="1440" height="1050" fetchpriority="high" alt="The Tend vision board, showing photo cards with handwritten captions beside today’s focus.">
+      </figure>
+    </section>
+
+    <section class="belief">
+      <div class="wrap">
+        <p>“More time outside” is a lovely wish. <span>“Walk outside for five minutes after my tea” is something you can do today.</span></p>
+      </div>
+    </section>
+
+    <div id="inside">
+      <section class="feature wrap">
+        <div class="copy">
+          <h2>Small plans, in plain sight</h2>
+          <p>Schedule a step, link it to something on your board and tick it off from Calendar or Today. Zoom out to see the whole year.</p>
+          <p>Completed habits and reflections appear here too, so you can look back at what you did.</p>
+        </div>
+        <figure><img src="/about/calendar.webp" width="1350" height="920" loading="lazy" alt="Tend’s calendar, where plans, habits and reflections appear by day."></figure>
+      </section>
+
+      <section class="feature letter wrap">
+        <figure><img src="/about/letter.webp" width="390" height="844" loading="lazy" alt="Writing a letter to your future self in Tend on a phone."></figure>
+        <div class="copy">
+          <h2>A letter for the person you’re becoming</h2>
+          <p>Write down what today feels like. Seal it, choose when it opens, and let it wait for you on your calendar.</p>
+          <p>You can download a copy, or save a reminder file for the opening day. The seal is a way to hide the text until the opening date.</p>
+          <p class="hand">Today feels like…</p>
+        </div>
+      </section>
+
+      <section class="more wrap">
+        <h2>Made to feel like yours</h2>
+        <dl>
+          <div><dt>Arrange a scrapbook</dt><dd>Move pieces around and add handwritten notes, stickers and tape. Phone and desktop layouts are separate.</dd></div>
+          <div><dt>Choose one focus</dt><dd>Pick an intention for today, with an easier step for the days you have less to give.</dd></div>
+          <div><dt>Check in gently</dt><dd>Pause to ask what still feels right, and write a short reflection.</dd></div>
+          <div><dt>Keep it close</dt><dd>Export your page as a wallpaper, or share an image of your board with a friend.</dd></div>
+          <div><dt>Grow with Sprout</dt><dd>A small plant companion keeps you company along the way.</dd></div>
+        </dl>
+      </section>
+    </div>
+
+    <section class="pin" id="pinterest">
+      <div class="wrap">
+        <div class="pin-title">
+          <p class="status">Planned · Requires Pinterest approval</p>
+          <h2>Look at your Pins. Write your own words.</h2>
+          <p>We’re planning a read-only inspiration viewer, so you can look through your own Pinterest boards while you think about what you want. It isn’t available yet. Today you can save a link you paste yourself and choose your own cover photo.</p>
+        </div>
+        <ul>
+          <li><strong>You choose to connect</strong>You would sign in through Pinterest’s own OAuth screen. Tend never sees your Pinterest password.</li>
+          <li><strong>Your boards and Pins, view only</strong>The viewer would show boards and Pins from your own account. It could not create, change or delete anything on Pinterest.</li>
+          <li><strong>Temporary display</strong>Pinterest API content would not be saved, copied into your Tend board or included in exports.</li>
+          <li><strong>Intentions stay separate</strong>You would write your intentions yourself, in your own words, apart from anything shown by Pinterest.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="data wrap" id="data">
+      <h2>You decide where your board lives</h2>
+      <div class="choices">
+        <div>
+          <h3>Stay a guest</h3>
+          <p>Your boards, plans and letter are stored in this browser. There’s nothing to sign up for. Clearing your site data removes them, so download anything you want to keep.</p>
+        </div>
+        <div>
+          <h3>Sync if you’d like to</h3>
+          <p>Where account sync is available, you can sign in to keep your boards with you across devices. It’s optional and uses Supabase to store your synced data.</p>
+        </div>
+      </div>
+      <a class="text" href="/privacy/">Read the privacy policy</a>
+    </section>
+
+    <section class="end">
+      <div class="wrap">
+        <img src="/tend.png" alt="" width="88" height="88" loading="lazy">
+        <h2>What would you like to tend?</h2>
+        <a class="button light" href="/">Start your board</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>Tend is an independent project and is not affiliated with or endorsed by Pinterest.</p>
+    <nav aria-label="Footer"><a href="/">Open Tend</a><a href="/privacy/">Privacy</a><a href="https://github.com/manc1811">Contact on GitHub</a></nav>
+  </footer>
+</body>
+</html>
