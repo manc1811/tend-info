@@ -63,17 +63,16 @@
       <p>
         We use your browser’s local storage to remember your name, intentions,
         photos, boards, notes, bookmarks, habit activity, calendar plans,
-        reflections and letters. This data stays in that browser until you
+        reflections, energy check-ins, garden activity and letters. This data stays in that browser until you
         delete it or clear the site’s storage. Anyone with access to your
-        browser profile could read it. A letter’s seal hides its text in the app
-        until the opening date. It does not encrypt your letter.
+        browser profile could read it. By default, a letter’s seal hides its words without encryption. If you choose a passphrase, Tend encrypts the letter text on your device when you seal it. Dates stay readable. Drafts may already have synced as plain text. Earlier copies and downloads are unaffected. We cannot recover a forgotten passphrase.
       </p>
       <h2>Optional account sync</h2>
       <p>
         If you sign in, Supabase processes your email address and account ID for
         authentication and stores your synced records, including letters, in a
         database. Uploaded photos go into private storage. Access rules restrict
-        users to their own data. This is not end-to-end encryption. Tend caches
+        users to their own data. Account sync does not encrypt your records end to end. Passphrase-protected letters sync as encrypted text after sealing. Tend caches
         account data and session information on your device. Your guest records
         stay separate unless you choose to copy them to your account.
       </p>
@@ -82,7 +81,14 @@
         unsent changes may stay on the device. Clearing the site’s data does not
         delete your cloud records. Data remains until removed or the account is
         deleted. Images may remain in private storage after you remove a board.
-        Contact the developer to request account and image deletion.
+        In the account menu, use Privacy &amp; data to delete your account and its files. Account deletion does not erase guest data or downloads. Other devices may retain local copies until cleared.
+      </p>
+      <h2>Backups and recovery</h2>
+      <p>We keep up to seven daily recovery copies of synced boards, plans and reflections. These exclude letters. Images no longer used by a current or recovery board become eligible for cleanup after they are at least 14 days old. Your own exported backups stay on your device. Protect them like a journal.</p>
+      <h2>Installation and reminders</h2>
+      <p>The app caches interface files and bundled artwork to work offline. Sync and reminders need internet access. Opting into push stores your time zone, subscription endpoint and delivery keys. Your browser’s push provider processes notifications. If email reminders are available and you opt in, Resend processes your address and a link to Tend. Reminders may indicate a letter is ready or a check-in is due. They do not contain your writing. Turn reminders off in the account menu.</p>
+      <h2>Optional diagnostics</h2>
+      <p>If enabled on this browser, Tend counts tab visits and error categories. The aggregate counts are retained for up to 90 days. We do not include user identifiers, page URLs, writing or photos in the events. To limit abuse, our API processes IP addresses and keeps temporary keyed request counters until scheduled cleanup. You can disable counting in Privacy &amp; data.
       </p>
       <h2>Pinterest and bookmarks</h2>
       <p>
