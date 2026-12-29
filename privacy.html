@@ -51,7 +51,7 @@
           ><img src="/tend.png" width="44" height="44" alt="" />Tend</a
         ><a href="/">Open the app</a>
       </nav>
-      <small>Effective December 28, 2026</small>
+      <small>Effective December 29, 2026</small>
       <h1>Privacy policy</h1>
       <p>
         Tend is an independent wellness planner developed by
@@ -106,22 +106,31 @@
         account sync.
       </p>
       <p>
-        The planned viewer would use Pinterest’s own sign-in and consent screen.
-        You could authorize read-only access to your own boards and Pins with
-        the boards:read and pins:read permissions. Tend would never need your
-        Pinterest password or post content on your behalf.
+        Once board browsing is available, you can choose to connect on
+        Pinterest’s own consent screen. Tend requests read-only access to your
+        boards and Pins (boards:read and pins:read). It never needs your
+        Pinterest password and cannot post, edit or delete Pins.
       </p>
       <p>
-        When you browse, Tend would request board names, Pin descriptions, links
-        and images for temporary display. It would request fresh data when you
-        reopen the viewer. API content would not be written into Tend’s browser
-        storage, database, boards, downloads or backups. Starting a new
-        intention opens a blank form. Your words and chosen photos are separate.
+        The viewer requests board names, Pin descriptions, links and images
+        for temporary display. It filters out group boards. Pinterest API
+        content stays out of Tend’s saved boards, synced data, AI prompts,
+        exports and backups. Closing the viewer clears the displayed content.
+        Starting a new intention opens a blank form.
       </p>
       <p>
-        The viewer would use a temporary session cookie and a server-side access
-        token. Disconnecting ends that session. You can also revoke app access
-        in your Pinterest settings. Your browser may cache images according to
+        Separate, secure cookies identify a sign-in attempt for up to ten
+        minutes and a browsing session for up to one hour. Our server stores
+        a one-time sign-in record and an encrypted access token in Supabase.
+        We discard refresh tokens. Expired sessions stop working immediately.
+        Scheduled daily cleanup removes expired records.
+      </p>
+      <p>
+        Closing the viewer lets you return during the same session. Choose
+        Disconnect to end it early. Tend also requests disconnection when you
+        sign out or erase your data on this device. A local flag lets the
+        browser retry an interrupted disconnect before showing boards again.
+        You can revoke Tend’s access in your Pinterest settings at any time. Your browser may cache images according to
         Pinterest’s own settings. Loading images or opening links sends normal
         request information such as your IP address to Pinterest. See
         <a href="https://policy.pinterest.com/en/privacy-policy"
